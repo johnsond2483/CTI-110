@@ -1,7 +1,7 @@
 # CTI-110
 # Final project- Rock, paper, scissors Demo Game
 # Darion J
-# 12/3/26
+# 12/4/26
 import random
 
 outcomes = {
